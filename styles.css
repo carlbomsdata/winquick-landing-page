@@ -594,6 +594,8 @@ h3 {
 
 .footer-inner > div { display: flex; gap: 22px; }
 
+.footer-credit a { color: inherit; font-size: inherit; }
+
 :focus-visible {
   outline: 3px solid rgba(15, 127, 90, .45);
   outline-offset: 3px;
